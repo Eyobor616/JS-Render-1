@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!--
+  Simple Card List HTML
+  - This page displays a grid of item cards that are rendered by `script.js`.
+  - Styling is provided by `styles.css`.
+  - To change the number of cards, edit the `items` array in `script.js`.
+-->
+<html lang="en">
+  <head>
+    <!-- Document metadata and responsive viewport -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Card List</title>
+    <!-- Link to the stylesheet that defines layout and card styles -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- App wrapper: centers content and provides max width -->
+    <div class="app">
+      <h1>Item Cards</h1>
+      <!--
+        Card container (empty at load). JavaScript will populate this
+        element with card elements based on the `items` array.
+        `aria-live="polite"` informs assistive tech of content updates.
+      -->
+      <div id="cardContainer" class="grid" aria-live="polite"></div>
+    </div>
+    <!-- Main script: creates and injects card HTML from data -->
+    <script src="script.js"></script>
+  </body>
+</html>
